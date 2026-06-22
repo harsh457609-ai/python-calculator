@@ -292,3 +292,9 @@
 # print("Sum : ", MyPkg.P1.m2.sum(20,20))
 # print("Accessing P1 - m2 module ")
 # print(MyPkg.P1.m2.Employee["name"])
+
+#pattren mathching in python:-
+# import re 
+# x = re.search(r"\d", "My Age is 25") 
+# print(x)   
+# print(x.group())   
